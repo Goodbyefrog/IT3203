@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTTP Status Codes</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <h1>HTTP Status Codes</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="methods-security.html">Methods and Security</a>
+        <a href="status-codes.html">Status Codes</a>
+        <a href="quiz.html">Quiz</a>
+    </nav>
+
+    <h2>Introduction</h2>
+
+    <p>
+        HTTP status codes are three-digit numbers sent by a server
+        in response to a client's request. They tell the browser
+        whether the request was successful, if more action is needed,
+        or if something went wrong.
+    </p>
+
+    <p>
+        Status codes are important because they help developers
+        understand what happens when a browser communicates with
+        a server. Some codes are common when browsing the internet,
+        such as 200 OK and 404 Not Found.
+    </p>
+
+    <h2>Categories of HTTP Status Codes</h2>
+
+    <h3>1xx - Informational</h3>
+
+    <p>
+        These codes mean that the server has received the request
+        and that the process is continuing. They provide information
+        before the final response is sent.
+    </p>
+
+    <h3>2xx - Success</h3>
+
+    <p>
+        These codes mean that the request was received and processed
+        successfully. For example, 200 OK means the request was
+        successful and the server returned a response.
+    </p>
+
+    <h3>3xx - Redirection</h3>
+
+    <p>
+        These codes mean that the client may need to take another
+        step to complete the request. For example, a website might
+        redirect a visitor to a new page address.
+    </p>
+
+    <h3>4xx - Client Errors</h3>
+
+    <p>
+        These codes mean that there is a problem with the request
+        or that the client cannot access the requested resource.
+        For example, 404 Not Found means the server could not find
+        the requested page.
+    </p>
+
+    <h3>5xx - Server Errors</h3>
+
+    <p>
+        These codes mean that the server failed to complete a request.
+        The problem may be caused by an unexpected error or another
+        issue on the server.
+    </p>
+
+    <h2>Common HTTP Status Codes</h2>
+
+    <h3>200 OK</h3>
+
+    <p>
+        This code means the request was successful. For example,
+        it may appear when a browser successfully loads a webpage.
+    </p>
+
+    <h3>301 Moved Permanently</h3>
+
+    <p>
+        This code means that a resource has permanently moved to
+        a new address. The browser can be redirected to the new URL.
+    </p>
+
+    <h3>400 Bad Request</h3>
+
+    <p>
+        This code means that the server cannot process the request
+        because the request contains invalid or incorrect information.
+    </p>
+
+    <h3>401 Unauthorized</h3>
+
+    <p>
+        This code means that the request needs valid authentication.
+        For example, a user may need to sign in before continuing.
+    </p>
+
+    <h3>403 Forbidden</h3>
+
+    <p>
+        This code means the server refuses to allow access to the
+        requested resource. The user may not have the required
+        permissions.
+    </p>
+
+    <h3>404 Not Found</h3>
+
+    <p>
+        This code means that the server cannot find the requested
+        resource. It often appears when someone visits a webpage
+        that does not exist or has been moved.
+    </p>
+
+    <h3>500 Internal Server Error</h3>
+
+    <p>
+        This code means that something unexpected went wrong on
+        the server while it was handling the request.
+    </p>
+
+    <h2>Different Versions of HTTP</h2>
+
+    <p>
+        HTTP has changed over time to improve the way information
+        is sent across the internet. Different versions have
+        introduced improvements to speed and communication.
+    </p>
+
+    <h3>HTTP/1.1</h3>
+
+    <p>
+        HTTP/1.1 allows connections to be reused for multiple
+        requests. This helps reduce the need to create a new
+        connection for every resource a website needs.
+    </p>
+
+    <h3>HTTP/2</h3>
+
+    <p>
+        HTTP/2 introduced a more efficient way to send information.
+        It allows multiple requests and responses to share one
+        connection at the same time, which can help websites
+        load more efficiently.
+    </p>
+
+    <h3>HTTP/3</h3>
+
+    <p>
+        HTTP/3 uses a technology called QUIC to transfer information.
+        It can improve connection speed and performance, especially
+        when network conditions are poor.
+    </p>
+
+    <p>
+        Although these versions work differently behind the scenes,
+        they still use important HTTP concepts such as requests,
+        responses, methods, headers, and status codes.
+    </p>
+
+    <h2>Research References</h2>
+
+    <p>
+        The following sources provide additional information about
+        HTTP, its status codes, and how the protocol works.
+    </p>
+
+    <ul>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview">
+                MDN Web Docs - Overview of HTTP
+            </a>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods">
+                MDN Web Docs - HTTP Request Methods
+            </a>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Status">
+                MDN Web Docs - HTTP Status Codes
+            </a>
+        </li>
+        <li>
+            <a href="https://www.rfc-editor.org/rfc/rfc9110">
+                RFC 9110 - HTTP Semantics
+            </a>
+        </li>
+        <li>
+            <a href="https://www.rfc-editor.org/rfc/rfc9114">
+                RFC 9114 - HTTP/3
+            </a>
+        </li>
+    </ul>
+
+    <h2>Conclusion</h2>
+
+    <p>
+        HTTP status codes help browsers and developers understand
+        the results of requests sent to a server. They show whether
+        a request succeeded, needs another step, or encountered
+        an error. Learning about HTTP versions also helps explain
+        how web communication has improved over time.
+    </p>
+
+    <p>
+        <a href="methods-security.html">Previous: Methods and Security</a> |
+        <a href="index.html">Back to Home</a>
+    </p>
+
+    <footer>
+        <p>IT 3203 Web Development Project - Milestone 1</p>
+    </footer>
+
+</body>
+</html>
